@@ -1,4 +1,4 @@
-<img src="icons/icon.png" align="left" width="160" hspace="16" alt="pyvrt logo">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="pyVRT icon">
 
 <h3>pyvrt</h3>
 
