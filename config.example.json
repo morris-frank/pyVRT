@@ -84,7 +84,7 @@
     "enabled": true,
     "pdf_filename": "project_report.pdf",
     "dpi": 180,
-    "logo_path": "logo.png",
+    "logo_path": null,
     "theme": {
       "bg": "#f5f3f0",
       "fg": "#29332e",

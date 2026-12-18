@@ -9,14 +9,14 @@
   <br>
   <br>
   <a href="https://github.com/morris-frank/pyVRT/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/morris-frank/pyVRT/ci.yml?style=flat-square&amp;label=CI&amp;labelColor=16211B&amp;color=1AB172" alt="CI">
+    <img src="https://img.shields.io/github/actions/workflow/status/morris-frank/pyVRT/ci.yml?style=flat-square&amp;label=CI&amp;labelColor=111111&amp;color=555555" alt="CI">
   </a>
-  <img src="https://img.shields.io/badge/status-alpha-8EDE3D?style=flat-square&amp;labelColor=16211B" alt="Alpha">
+  <img src="https://img.shields.io/badge/status-alpha-555555?style=flat-square&amp;labelColor=111111" alt="Alpha">
   <a href="pyproject.toml">
-    <img src="https://img.shields.io/badge/python-3.13-1AB172?style=flat-square&amp;labelColor=16211B" alt="Python 3.13">
+    <img src="https://img.shields.io/badge/python-3.13-555555?style=flat-square&amp;labelColor=111111" alt="Python 3.13">
   </a>
   <a href="mise.toml">
-    <img src="https://img.shields.io/badge/gdal-3.13-8EDE3D?style=flat-square&amp;labelColor=16211B" alt="GDAL 3.13">
+    <img src="https://img.shields.io/badge/gdal-3.13-555555?style=flat-square&amp;labelColor=111111" alt="GDAL 3.13">
   </a>
 </p>
 
